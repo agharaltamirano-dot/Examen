@@ -1,0 +1,246 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EDDA\\source\\repos\\Examen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{917ECA14-7A17-4A9E-A71D-F0027EAD0D05}|Domai\\Domai.csproj|c:\\users\\edda\\source\\repos\\examen\\domai\\entities\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917ECA14-7A17-4A9E-A71D-F0027EAD0D05}|Domai\\Domai.csproj|solutionrelative:domai\\entities\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F38B15-EBAC-4041-95A7-3A43A199FE13}|Api\\Api.csproj|c:\\users\\edda\\source\\repos\\examen\\api\\api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{F2F38B15-EBAC-4041-95A7-3A43A199FE13}|Api\\Api.csproj|solutionrelative:api\\api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F38B15-EBAC-4041-95A7-3A43A199FE13}|Api\\Api.csproj|c:\\users\\edda\\source\\repos\\examen\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F38B15-EBAC-4041-95A7-3A43A199FE13}|Api\\Api.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F38B15-EBAC-4041-95A7-3A43A199FE13}|Api\\Api.csproj|c:\\users\\edda\\source\\repos\\examen\\api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F38B15-EBAC-4041-95A7-3A43A199FE13}|Api\\Api.csproj|solutionrelative:api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43E402F8-81B2-4727-8AAF-D59E6460BEDC}|Infraestructure\\Infraestructure.csproj|c:\\users\\edda\\source\\repos\\examen\\infraestructure\\repositorio\\empleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43E402F8-81B2-4727-8AAF-D59E6460BEDC}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\repositorio\\empleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80055FAE-D601-44A0-BDFE-F707F95E7E6F}|Aplication\\Aplication.csproj|c:\\users\\edda\\source\\repos\\examen\\aplication\\usescases\\registrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80055FAE-D601-44A0-BDFE-F707F95E7E6F}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usescases\\registrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80055FAE-D601-44A0-BDFE-F707F95E7E6F}|Aplication\\Aplication.csproj|c:\\users\\edda\\source\\repos\\examen\\aplication\\usescases\\listarempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80055FAE-D601-44A0-BDFE-F707F95E7E6F}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usescases\\listarempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917ECA14-7A17-4A9E-A71D-F0027EAD0D05}|Domai\\Domai.csproj|c:\\users\\edda\\source\\repos\\examen\\domai\\interfaces\\iempleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917ECA14-7A17-4A9E-A71D-F0027EAD0D05}|Domai\\Domai.csproj|solutionrelative:domai\\interfaces\\iempleadorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80055FAE-D601-44A0-BDFE-F707F95E7E6F}|Aplication\\Aplication.csproj|c:\\users\\edda\\source\\repos\\examen\\aplication\\dtos\\empleadodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80055FAE-D601-44A0-BDFE-F707F95E7E6F}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\empleadodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F38B15-EBAC-4041-95A7-3A43A199FE13}|Api\\Api.csproj|c:\\users\\edda\\source\\repos\\examen\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F2F38B15-EBAC-4041-95A7-3A43A199FE13}|Api\\Api.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43E402F8-81B2-4727-8AAF-D59E6460BEDC}|Infraestructure\\Infraestructure.csproj|c:\\users\\edda\\source\\repos\\examen\\infraestructure\\data\\bdcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43E402F8-81B2-4727-8AAF-D59E6460BEDC}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\data\\bdcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80055FAE-D601-44A0-BDFE-F707F95E7E6F}|Aplication\\Aplication.csproj|c:\\users\\edda\\source\\repos\\examen\\aplication\\aplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{80055FAE-D601-44A0-BDFE-F707F95E7E6F}|Aplication\\Aplication.csproj|solutionrelative:aplication\\aplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43E402F8-81B2-4727-8AAF-D59E6460BEDC}|Infraestructure\\Infraestructure.csproj|c:\\users\\edda\\source\\repos\\examen\\infraestructure\\infraestructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{43E402F8-81B2-4727-8AAF-D59E6460BEDC}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\infraestructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917ECA14-7A17-4A9E-A71D-F0027EAD0D05}|Domai\\Domai.csproj|c:\\users\\edda\\source\\repos\\examen\\domai\\domai.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{917ECA14-7A17-4A9E-A71D-F0027EAD0D05}|Domai\\Domai.csproj|solutionrelative:domai\\domai.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Api.http",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Api\\Api.http",
+              "RelativeDocumentMoniker": "Api\\Api.http",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Api\\Api.http",
+              "RelativeToolTip": "Api\\Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-03T00:56:10.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Api\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:55:18.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Api\\Program.cs",
+              "RelativeDocumentMoniker": "Api\\Program.cs",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Api\\Program.cs",
+              "RelativeToolTip": "Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:46:39.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ListarEmpleados.cs",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Aplication\\UsesCases\\ListarEmpleados.cs",
+              "RelativeDocumentMoniker": "Aplication\\UsesCases\\ListarEmpleados.cs",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Aplication\\UsesCases\\ListarEmpleados.cs",
+              "RelativeToolTip": "Aplication\\UsesCases\\ListarEmpleados.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:28:20.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Domai\\Entities\\Empleado.cs",
+              "RelativeDocumentMoniker": "Domai\\Entities\\Empleado.cs",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Domai\\Entities\\Empleado.cs",
+              "RelativeToolTip": "Domai\\Entities\\Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:28:20.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Registrar.cs",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Aplication\\UsesCases\\Registrar.cs",
+              "RelativeDocumentMoniker": "Aplication\\UsesCases\\Registrar.cs",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Aplication\\UsesCases\\Registrar.cs",
+              "RelativeToolTip": "Aplication\\UsesCases\\Registrar.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:28:20.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IEmpleadoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Domai\\Interfaces\\IEmpleadoRepositorio.cs",
+              "RelativeDocumentMoniker": "Domai\\Interfaces\\IEmpleadoRepositorio.cs",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Domai\\Interfaces\\IEmpleadoRepositorio.cs",
+              "RelativeToolTip": "Domai\\Interfaces\\IEmpleadoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:28:20.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmpleadoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Infraestructure\\Repositorio\\EmpleadoRepositorio.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Repositorio\\EmpleadoRepositorio.cs",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Infraestructure\\Repositorio\\EmpleadoRepositorio.cs",
+              "RelativeToolTip": "Infraestructure\\Repositorio\\EmpleadoRepositorio.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAEEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:28:17.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmpleadoDtos.cs",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Aplication\\DTOs\\EmpleadoDtos.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\EmpleadoDtos.cs",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Aplication\\DTOs\\EmpleadoDtos.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\EmpleadoDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:28:20.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Api\\appsettings.json",
+              "RelativeToolTip": "Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-03T00:55:08.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BdContext.cs",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Infraestructure\\Data\\BdContext.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Data\\BdContext.cs",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Infraestructure\\Data\\BdContext.cs",
+              "RelativeToolTip": "Infraestructure\\Data\\BdContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:28:21.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Aplication.csproj",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Aplication\\Aplication.csproj",
+              "RelativeDocumentMoniker": "Aplication\\Aplication.csproj",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Aplication\\Aplication.csproj",
+              "RelativeToolTip": "Aplication\\Aplication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T00:28:20.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Infraestructure.csproj",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Infraestructure\\Infraestructure.csproj",
+              "RelativeDocumentMoniker": "Infraestructure\\Infraestructure.csproj",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Infraestructure\\Infraestructure.csproj",
+              "RelativeToolTip": "Infraestructure\\Infraestructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T00:28:16.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Domai.csproj",
+              "DocumentMoniker": "C:\\Users\\EDDA\\source\\repos\\Examen\\Domai\\Domai.csproj",
+              "RelativeDocumentMoniker": "Domai\\Domai.csproj",
+              "ToolTip": "C:\\Users\\EDDA\\source\\repos\\Examen\\Domai\\Domai.csproj",
+              "RelativeToolTip": "Domai\\Domai.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T00:28:13.17Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

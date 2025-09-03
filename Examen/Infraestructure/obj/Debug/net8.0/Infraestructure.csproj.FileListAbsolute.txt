@@ -1,0 +1,15 @@
+C:\Users\EDDA\source\repos\Examen\Infraestructure\bin\Debug\net8.0\Infraestructure.deps.json
+C:\Users\EDDA\source\repos\Examen\Infraestructure\bin\Debug\net8.0\Infraestructure.dll
+C:\Users\EDDA\source\repos\Examen\Infraestructure\bin\Debug\net8.0\Infraestructure.pdb
+C:\Users\EDDA\source\repos\Examen\Infraestructure\bin\Debug\net8.0\Domai.dll
+C:\Users\EDDA\source\repos\Examen\Infraestructure\bin\Debug\net8.0\Domai.pdb
+C:\Users\EDDA\source\repos\Examen\Infraestructure\obj\Debug\net8.0\Infraestructure.csproj.AssemblyReference.cache
+C:\Users\EDDA\source\repos\Examen\Infraestructure\obj\Debug\net8.0\Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EDDA\source\repos\Examen\Infraestructure\obj\Debug\net8.0\Infraestructure.AssemblyInfoInputs.cache
+C:\Users\EDDA\source\repos\Examen\Infraestructure\obj\Debug\net8.0\Infraestructure.AssemblyInfo.cs
+C:\Users\EDDA\source\repos\Examen\Infraestructure\obj\Debug\net8.0\Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\EDDA\source\repos\Examen\Infraestructure\obj\Debug\net8.0\Infraest.B0D41582.Up2Date
+C:\Users\EDDA\source\repos\Examen\Infraestructure\obj\Debug\net8.0\Infraestructure.dll
+C:\Users\EDDA\source\repos\Examen\Infraestructure\obj\Debug\net8.0\refint\Infraestructure.dll
+C:\Users\EDDA\source\repos\Examen\Infraestructure\obj\Debug\net8.0\Infraestructure.pdb
+C:\Users\EDDA\source\repos\Examen\Infraestructure\obj\Debug\net8.0\ref\Infraestructure.dll

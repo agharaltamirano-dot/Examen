@@ -1,0 +1,11 @@
+C:\Users\EDDA\source\repos\Examen\Domai\bin\Debug\net8.0\Domai.deps.json
+C:\Users\EDDA\source\repos\Examen\Domai\bin\Debug\net8.0\Domai.dll
+C:\Users\EDDA\source\repos\Examen\Domai\bin\Debug\net8.0\Domai.pdb
+C:\Users\EDDA\source\repos\Examen\Domai\obj\Debug\net8.0\Domai.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EDDA\source\repos\Examen\Domai\obj\Debug\net8.0\Domai.AssemblyInfoInputs.cache
+C:\Users\EDDA\source\repos\Examen\Domai\obj\Debug\net8.0\Domai.AssemblyInfo.cs
+C:\Users\EDDA\source\repos\Examen\Domai\obj\Debug\net8.0\Domai.csproj.CoreCompileInputs.cache
+C:\Users\EDDA\source\repos\Examen\Domai\obj\Debug\net8.0\Domai.dll
+C:\Users\EDDA\source\repos\Examen\Domai\obj\Debug\net8.0\refint\Domai.dll
+C:\Users\EDDA\source\repos\Examen\Domai\obj\Debug\net8.0\Domai.pdb
+C:\Users\EDDA\source\repos\Examen\Domai\obj\Debug\net8.0\ref\Domai.dll
